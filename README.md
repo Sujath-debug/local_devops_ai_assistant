@@ -97,6 +97,10 @@ CPU (local machine)
 * Extended DevOps prompt library
 * Benchmarking and performance tuning guide
 
+## Architecure Images
+
+* Checkout the foders "screenshots" and "architecture" for images
+
 ## Author
 
 Sujath Ali
